@@ -1,10 +1,10 @@
 const portfolio = {
   filters: ['全部', '品牌识别', '数字体验', '创意开发'],
   projects: [
-    { title: '山止川行', type: '品牌识别', year: '2025', description: '为当代茶品牌重构一套可呼吸的东方视觉语言。', image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=85' },
-    { title: '听见而行', type: '数字体验', year: '2025', description: '一场关于观看与被观看的线上实验展览。', image: 'https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85' },
-    { title: '创作列表', type: '品牌识别', year: '2024', description: '给一家独立建筑事务所设计新的身份和工作方式。', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85' },
-    { title: '灵感启发', type: '创意开发', year: '2024', description: '用实时数据生成一件关于城市节奏的动态作品。', image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85' }
+    { title: '作品概览', type: '品牌识别', year: '2025', description: '为当代茶品牌重构一套可呼吸的东方视觉语言。', image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=85' },
+    { title: '创作历程', type: '数字体验', year: '2025', description: '一场关于观看与被观看的线上实验展览。', image: 'https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85' },
+    { title: '参加项目', type: '品牌识别', year: '2024', description: '给一家独立建筑事务所设计新的身份和工作方式。', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85' },
+    { title: '实习经历', type: '创意开发', year: '2024', description: '用实时数据生成一件关于城市节奏的动态作品。', image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85' }
   ],
   experience: [
     { date: '2024 — 至今', role: '独立设计师 / 创意开发者', company: '北京 · 自由职业' },
