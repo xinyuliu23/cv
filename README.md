@@ -1,5 +1,7 @@
 # 刘鑫瑀 · 个人作品集
 
+[在线浏览](https://xinyuliu23.github.io/cv/)
+
 这是一个使用 Node.js + Vite 的静态作品集网站。
 
 ## 本地开发
@@ -20,9 +22,9 @@ npm run preview
 
 ## 更新内容
 
-- 项目和筛选分类：编辑 `script.js` 顶部的 `portfolio.projects`。
-- 工作经历：编辑 `script.js` 顶部的 `portfolio.experience`。
-- 个人介绍、邮箱、导航：编辑 `index.html` 对应语义区块。
-- 颜色、字体、间距：编辑 `styles.css` 顶部的 CSS 变量。
+- 五类作品与作品图片：编辑 `script.js` 中的 `portfolioSections`，图片放在 `public/artworks/`。
+- 创作作品的点击翻页图片：编辑 `script.js` 中 `portfolioSections` 的 `creation.works`。
+- 封面、个人简介和导航：编辑 `index.html` 对应区块。
+- 颜色、字体和基础样式：编辑 `styles.css`；古典风格与作品集版式分别在 `classical.css`、`portfolio.css`。
 
-作品封面使用 Unsplash 远程图片，部署时可替换为自己的本地图片地址。
+网站图片使用本地资源，新增作品后可放入 `public/artworks/` 并在 `script.js` 中添加对应路径。

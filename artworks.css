@@ -1,0 +1,231 @@
+.artwork-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr);
+  gap: clamp(32px, 5vw, 76px);
+  align-items: center;
+  margin-top: 132px;
+  padding-top: 62px;
+  border-top: 1px solid var(--line);
+}
+
+.artwork-stage {
+  height: clamp(390px, 43vw, 550px);
+  min-width: 0;
+  position: relative;
+}
+
+.artwork-stage::before {
+  content: '';
+  position: absolute;
+  width: 72%;
+  aspect-ratio: 1;
+  left: 14%;
+  top: 8%;
+  border: 1px solid rgba(23, 35, 31, .12);
+  border-radius: 50%;
+}
+
+.artwork-deck {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: radial-gradient(ellipse at 50% 52%, rgba(215, 243, 91, .16), transparent 68%);
+  cursor: pointer;
+  perspective: 1000px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.artwork-deck:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 5px;
+}
+
+.artwork-stack {
+  position: absolute;
+  inset: 0;
+}
+
+.artwork-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 8px;
+  border: 1px solid rgba(23, 35, 31, .22);
+  background: #e9e4da;
+  box-shadow: 0 24px 48px rgba(23, 35, 31, .2);
+  transition: transform .65s cubic-bezier(.2, .75, .25, 1), box-shadow .4s ease;
+}
+
+.artwork-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #eee9df;
+}
+
+.artwork-card.landscape {
+  width: min(86%, 470px);
+  height: 78%;
+}
+
+.artwork-card.portrait {
+  width: 62%;
+  height: 94%;
+}
+
+.artwork-card[data-depth='0'] {
+  z-index: 4;
+  transform: translate(-50%, -50%) rotate(-2.5deg);
+  box-shadow: 0 30px 60px rgba(23, 35, 31, .25);
+}
+
+.artwork-card[data-depth='1'] {
+  z-index: 3;
+  transform: translate(calc(-50% + 24px), calc(-50% + 5px)) rotate(4deg) scale(.96);
+}
+
+.artwork-card[data-depth='2'] {
+  z-index: 2;
+  transform: translate(calc(-50% - 31px), calc(-50% + 8px)) rotate(-6deg) scale(.92);
+}
+
+.artwork-card[data-depth='3'] {
+  z-index: 1;
+  transform: translate(calc(-50% + 39px), calc(-50% + 12px)) rotate(7deg) scale(.88);
+}
+
+.artwork-deck:hover .artwork-card[data-depth='0'] {
+  box-shadow: 0 34px 68px rgba(23, 35, 31, .3);
+}
+
+.artwork-deck-mark {
+  position: absolute;
+  z-index: 5;
+  right: 12px;
+  bottom: 13px;
+  padding: 8px 10px;
+  background: var(--acid);
+  color: var(--ink);
+  font: 10px var(--mono);
+  letter-spacing: .04em;
+  pointer-events: none;
+}
+
+.artwork-deck-mark span {
+  margin-left: 9px;
+  font-size: 15px;
+}
+
+.artwork-copy {
+  padding: 20px 0;
+}
+
+.artwork-copy .eyebrow {
+  margin-bottom: 20px;
+}
+
+.artwork-copy h3 {
+  margin: 0;
+  font-size: clamp(36px, 4.5vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -.075em;
+}
+
+.artwork-copy h3 em {
+  color: var(--coral);
+  font-style: normal;
+}
+
+.artwork-description {
+  max-width: 330px;
+  margin: 25px 0 38px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.artwork-current {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.artwork-counter {
+  color: var(--coral);
+  font: 11px var(--mono);
+}
+
+.artwork-current strong {
+  font-size: 20px;
+  letter-spacing: -.04em;
+}
+
+.artwork-progress {
+  display: flex;
+  gap: 7px;
+  margin-top: 23px;
+}
+
+.artwork-progress span {
+  width: 21px;
+  height: 2px;
+  background: var(--line);
+  transition: width .3s ease, background .3s ease;
+}
+
+.artwork-progress span.active {
+  width: 38px;
+  background: var(--coral);
+}
+
+@media (max-width: 760px) {
+  .artwork-feature {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 92px;
+    padding-top: 42px;
+  }
+
+  .artwork-stage {
+    height: min(92vw, 470px);
+    min-height: 350px;
+  }
+
+  .artwork-copy {
+    padding: 0 2px 10px;
+  }
+
+  .artwork-copy .eyebrow {
+    margin-bottom: 14px;
+  }
+
+  .artwork-description {
+    margin: 18px 0 26px;
+  }
+}
+
+@media (max-width: 420px) {
+  .artwork-card.landscape {
+    width: 91%;
+    height: 73%;
+  }
+
+  .artwork-card.portrait {
+    width: 67%;
+    height: 91%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artwork-card,
+  .artwork-progress span {
+    transition: none;
+  }
+}
