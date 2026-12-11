@@ -22,7 +22,7 @@ npm run preview
 
 ## 更新内容
 
-- 五类作品与作品图片：编辑 `script.js` 中的 `portfolioSections`，图片放在 `public/artworks/`。
+- 五类作品与作品图片：编辑 `script.js` 中的 `portfolioSections`，图片放在 `public/artworks/`；GitHub Pages 的分支发布还需要将图片同步到根目录 `artworks/`。
 - 创作作品的点击翻页图片：编辑 `script.js` 中 `portfolioSections` 的 `creation.works`。
 - 封面、个人简介和导航：编辑 `index.html` 对应区块。
 - 颜色、字体和基础样式：编辑 `styles.css`；古典风格与作品集版式分别在 `classical.css`、`portfolio.css`。
